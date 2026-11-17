@@ -1,21 +1,4 @@
-.site-btn{
-    font-size: 14px;
-    font-weight: 500;
-    border: 0;
-    padding: 1px 29px;
-    line-height: 35px;
-    color: white;
-    background-color: #767676;
-    border-radius: 0;
-    transition: 0s;
-}
-
-.site-btn:hover{
-    color: white;
-    background-color: #54B689;
-}
-
-li{
+.resume-list li{
     margin-bottom: 10px;
 }
 
@@ -24,13 +7,8 @@ li{
 }
 
 .no-underline {
-    text-decoration: none !important; /* Removes underline */
-    color: inherit; /* Keeps default text color */
+    text-decoration: none !important;
     display: inline-flex;
     align-items: center;
-    gap: 6px; /* Space between icon and text */
-}
-
-.no-underline:hover {
-    color: #007bff; /* Optional: Change color on hover */
+    gap: 6px;
 }
